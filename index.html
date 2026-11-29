@@ -221,42 +221,49 @@
     // Ссылки на фото заменены на стильные заглушки. 
     // Чтобы поставить реальные фото, замени ссылку в поле `image` на прямую (jpg/png).
 const PRODUCTS = [
-      // Обувь (Jordan 13 - 5шт)
-      { id: 1, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://kicksonfire.by/wp-content/uploads/6a2b700f2d3fc0f54975b700cc9a96aa29881ad3-600x600.jpg', sizes: [39,40,41,42,43,44,45] },
-      { id: 2, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://share.google/K9Dp4O2EARuq3ow7d', sizes: [39,40,41,42,43,44,45] },
-      { id: 3, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://share.google/9JZGFLouEDXXM9v1K', sizes: [39,40,41,42,43,44,45] },
-      { id: 4, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://share.google/N8uvrx313ar7dJjln', sizes: [39,40,41,42,43,44,45] },
-      { id: 5, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://share.google/kdxpfp2H3RkDqnelP', sizes: [39,40,41,42,43,44,45] },
-      // Обувь (Balenciaga Runner - 4шт)
-      { id: 6, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://share.google/MPAV49GIQd4Fg4x7d', sizes: [39,40,41,42,43,44,45] },
-      { id: 7, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://share.google/xHUiYOHR3HgzK8IE8', sizes: [39,40,41,42,43,44,45] },
-      { id: 8, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://share.google/NdZXxDLIHUob0QdbW', sizes: [39,40,41,42,43,44,45] },
-      { id: 9, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://share.google/Qa3I7F3XXexblmruw', sizes: [39,40,41,42,43,44,45] },
-      // Обувь (Adidas Jeremy Scott - 3шт)
-      { id: 10, name: 'Adidas Jeremy Scott', category: 'Обувь', price: 410, image: 'https://share.google/sv0dbBq9QxZeTxUil', sizes: [39,40,41,42,43,44,45] },
-      { id: 11, name: 'Adidas Jeremy Scott', category: 'Обувь', price: 410, image: 'https://share.google/vs1OGJWVUpa1LVbht', sizes: [39,40,41,42,43,44,45] },
-      { id: 12, name: 'Adidas Jeremy Scott', category: 'Обувь', price: 410, image: 'https://share.google/d998Am5JvgoQY57Ya', sizes: [39,40,41,42,43,44,45] },
+      // Обувь (Jordan 13)
+      { id: 1, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 2, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 3, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 4, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 5, name: 'Jordan 13', category: 'Обувь', price: 180, image: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
       
-      // Худи (Marcelo Burlon - 3шт)
-      { id: 13, name: 'Худи Marcelo Burlon', category: 'Худи', price: 160, image: 'https://share.google/KntBip8vlywOvqiuJ', sizes: ['S','M','L','XL','XXL'] },
-      { id: 14, name: 'Худи Marcelo Burlon', category: 'Худи', price: 160, image: 'https://share.google/q7OrOlEt9MlQQiwOg', sizes: ['S','M','L','XL','XXL'] },
-      { id: 15, name: 'Худи Marcelo Burlon', category: 'Худи', price: 160, image: 'https://share.google/TzF9cUydP7yGij3Op', sizes: ['S','M','L','XL','XXL'] },
-      // Худи (Sp5der - 3шт)
-      { id: 16, name: 'Худи Sp5der', category: 'Худи', price: 165, image: 'https://share.google/YzxLorq5JPy0VXWrv', sizes: ['S','M','L','XL','XXL'] },
-      { id: 17, name: 'Худи Sp5der', category: 'Худи', price: 165, image: 'https://share.google/W6RCH3WdZwQihHUFU', sizes: ['S','M','L','XL','XXL'] },
-      { id: 18, name: 'Худи Sp5der', category: 'Худи', price: 165, image: 'https://share.google/w9jyiPvoHhuoTsUip', sizes: ['S','M','L','XL','XXL'] },
-      // Худи (Amiri - 3шт)
-      { id: 19, name: 'Худи Amiri', category: 'Худи', price: 180, image: 'https://share.google/A8rADs6pa3yy5QVWB', sizes: ['S','M','L','XL','XXL'] },
-      { id: 20, name: 'Худи Amiri', category: 'Худи', price: 180, image: 'https://share.google/ofqRU2rj0uuIEFUIc', sizes: ['S','M','L','XL','XXL'] },
-      { id: 21, name: 'Худи Amiri', category: 'Худи', price: 180, image: 'https://share.google/YyYTA4WrnjbsoAO2E', sizes: ['S','M','L','XL','XXL'] },
+      // Обувь (Balenciaga Runner)
+      { id: 6, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 7, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 8, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 9, name: 'Balenciaga Runner', category: 'Обувь', price: 320, image: 'https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
       
-      // Джинсы (Purple - 3шт)
-      { id: 22, name: 'Джинсы Purple', category: 'Джинсы', price: 110, image: 'https://share.google/QlXTu7G0LFOHcIJPo', sizes: ['S','M','L','XL','XXL'] },
-      { id: 23, name: 'Джинсы Purple', category: 'Джинсы', price: 110, image: 'https://share.google/yQIeI5uUbSJ9vngc7', sizes: ['S','M','L','XL','XXL'] },
-      { id: 24, name: 'Джинсы Purple', category: 'Джинсы', price: 110, image: 'https://share.google/sSZa25l5iH1UeA7cf', sizes: ['S','M','L','XL','XXL'] },
-      // Джинсы (Galery Dept - 2шт)
-      { id: 25, name: 'Джинсы Galery Dept', category: 'Джинсы', price: 110, image: 'https://share.google/i3GRlX0Zfpsxc2hAb', sizes: ['S','M','L','XL','XXL'] },
-      { id: 26, name: 'Джинсы Galery Dept', category: 'Джинсы', price: 110, image: 'https://share.google/WpZr0DetNfSmRFPiJ', sizes: ['S','M','L','XL','XXL'] }
+      // Обувь (Adidas Jeremy Scott)
+      { id: 10, name: 'Adidas Jeremy Scott', category: 'Обувь', price: 410, image: 'https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 11, name: 'Adidas Jeremy Scott', category: 'Обувь', price: 410, image: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      { id: 12, name: 'Adidas Jeremy Scott', category: 'Обувь', price: 410, image: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80', sizes: [39,40,41,42,43,44,45] },
+      
+      // Худи (Marcelo Burlon)
+      { id: 13, name: 'Худи Marcelo Burlon', category: 'Худи', price: 160, image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 14, name: 'Худи Marcelo Burlon', category: 'Худи', price: 160, image: 'https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 15, name: 'Худи Marcelo Burlon', category: 'Худи', price: 160, image: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      
+      // Худи (Sp5der)
+      { id: 16, name: 'Худи Sp5der', category: 'Худи', price: 165, image: 'https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 17, name: 'Худи Sp5der', category: 'Худи', price: 165, image: 'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 18, name: 'Худи Sp5der', category: 'Худи', price: 165, image: 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      
+      // Худи (Amiri)
+      { id: 19, name: 'Худи Amiri', category: 'Худи', price: 180, image: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 20, name: 'Худи Amiri', category: 'Худи', price: 180, image: 'https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 21, name: 'Худи Amiri', category: 'Худи', price: 180, image: 'https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      
+      // Джинсы (Purple)
+      { id: 22, name: 'Джинсы Purple', category: 'Джинсы', price: 110, image: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 23, name: 'Джинсы Purple', category: 'Джинсы', price: 110, image: 'https://images.unsplash.com/photo-1604176354204-9268737828e4?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 24, name: 'Джинсы Purple', category: 'Джинсы', price: 110, image: 'https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      
+      // Джинсы (Galery Dept)
+      { id: 25, name: 'Джинсы Galery Dept', category: 'Джинсы', price: 110, image: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80', sizes: ['S','M','L','XL','XXL'] },
+      { id: 26, name: 'Джинсы Galery Dept', category: 'Джинсы', price: 110, image: 'https://images.unsplash.com/photo-1475178626620-a4d074967452?w=600&q=80', sizes: ['S','M','L','XL','XXL'] }
+    ];
+    XXL'] }
     ];
 
     // === СОСТОЯНИЕ ===
